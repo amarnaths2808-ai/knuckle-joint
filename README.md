@@ -42,3 +42,5 @@ A knuckle joint works on the principle of transmitting tensile force between two
 
 **9. RESULT:**
 Thus, the knuckle joint assembly was successfully completed, and its construction and working were studied.
+
+
