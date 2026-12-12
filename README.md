@@ -3,6 +3,7 @@
 To assemble the different components of a knuckle joint and study its construction and working.
 
 **NAME:** S.AMARNATH
+
 **REG NO:** 212224250001
 
 **2. APPARATUS REQUIRED:**
